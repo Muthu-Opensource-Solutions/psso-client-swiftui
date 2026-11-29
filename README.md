@@ -18,7 +18,7 @@ Please select the setup guide corresponding to your Identity Provider's capabili
 - 🔑 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( Password Synchronization Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/wiki/Setup-Guidelines-PSSO%E2%80%90IdP%E2%80%90Proxy-Tool-(-Password-Synchronization-Workflow-))**  
   *Use this guide if your Identity Provider supports the **Resource Owner Password Credentials Grant** (`grant_type: password` / ROPG). This workflow enables local account password synchronization, keychain unlocking with the same password, on-demand local account creation (`EnableCreateUserAtLogin`), and zero-touch Setup Assistant enrollment during Automated Device Enrollment (ADE).*
 
-- 🌐 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( OpenID Connect ‐ OIDC Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/wiki/Setup-Guidelines-PSSO%E2%80%90IdP%E2%80%90Proxy-Tool-(-OpenID-Connect-%E2%80%90-OIDC-Workflow-))**  
+- 🌐 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( OpenID Connect ‐ OIDC Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/wiki/Setup-Guidelines-PSSO%E2%80%90IdP%E2%80%90Proxy-Tool-(-OpenID-Connect-%E2%80%90-OIDC--Workflow-))**  
   *Use this guide if your Identity Provider does **not** support ROPG (such as Google Workspace, Microsoft Entra ID, Okta, etc.) or if you want users to log in to macOS using interactive OIDC web authentication (supporting MFA, Passkeys/FIDO2, and Conditional Access) with Platform SSO 2.0 key service unlock.*
 
 ---
